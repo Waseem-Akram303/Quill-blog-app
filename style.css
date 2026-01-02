@@ -1,0 +1,89 @@
+body {
+    background: #f4f4f4;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 500px;
+    background: white;
+    padding: 20px;
+    margin: 50px auto;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* Input and editor */
+input {
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+#editor {
+    width: 90%;
+    height: 150px; /* editor height */
+    background: white;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Add button */
+#addBtn {
+    width: 70%;
+    padding: 10px;
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+#addBtn:hover{
+    background: #0d6dd4d3;
+}
+
+/* Error message */
+#error {
+    color: red;
+    font-size: 14px;
+}
+
+/* Blog display */
+.blog {
+    background: #eee;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    text-align: justify;
+    overflow-wrap: break-word; /* ensures long content wraps */
+}
+
+/* Delete button */
+.delBtn{
+    padding: 5px 10px;
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    margin-top: 5px;
+}
+.delBtn:hover{
+    background: #e60000;
+}
+
+/* Confirm button style (optional) */
+.confBtn{
+    color: red;
+}
+
+/* Optional: Quill toolbar spacing */
+.ql-toolbar {
+    border-radius: 5px 5px 0 0;
+}
+.ql-container {
+    border-radius: 0 0 5px 5px;
+}
